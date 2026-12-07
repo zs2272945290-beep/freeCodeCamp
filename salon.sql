@@ -173,14 +173,14 @@ ALTER TABLE ONLY public.services ALTER COLUMN service_id SET DEFAULT nextval('pu
 -- Data for Name: appointments; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.appointments VALUES (1, 1, 1, '2');
+INSERT INTO public.appointments VALUES (1, 1, 1, '11am');
 
 
 --
 -- Data for Name: customers; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.customers VALUES (1, '111-111-111', '111');
+INSERT INTO public.customers VALUES (1, 'Fabio', '555-555-5555');
 
 
 --
